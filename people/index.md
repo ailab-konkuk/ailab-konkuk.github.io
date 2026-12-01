@@ -15,7 +15,7 @@ title: People
 ### Ph.D Course
 * [KyungHan Kim(김경한)](./KimKyunghan)
 * [Byungkwon Yoo(유병권)](./YooByungkwon)
-* [Hyunseop Kim(김현섭)](./KimHyunseop)
+* [Hyun Sup Kim(김현섭)](./KimHyunseop)
 
 ### M.S Course
 * [KyungMin Lee(이경민)](./LeeKyungmin)
