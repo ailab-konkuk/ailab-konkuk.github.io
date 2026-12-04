@@ -5,7 +5,7 @@ title: "G.A²Framework — Core Research (세부 1)"
 
 # G.A²Framework: General-purpose Agent Architecture Framework
 
-**Lead Researcher: 김청해 (Chunghae Kim)**
+**Lead Researcher: 김청해 (Cheonghae Kim)**
 
 ---
 

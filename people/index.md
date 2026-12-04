@@ -19,7 +19,7 @@ title: People
 
 ### M.S Course
 * [KyungMin Lee(이경민)](./LeeKyungmin)
-* [ChungHae Kim(김청해)](./KimChunghae)
+* [Cheonghae Kim(김청해)](./KimCheonghae)
 * [DongHee Kim(김동희)](./KimDonghee)
 * [SongHeon Lee(이송헌)](./LeeSongheon)
 * [SungHoon Jang(장성훈)](./JangSunghoon)
